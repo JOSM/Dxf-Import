@@ -2,3 +2,5 @@
 /build/
 javadoc
 lib
+dependency-reduced-pom.xml
+target/
